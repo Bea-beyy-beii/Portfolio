@@ -1,0 +1,20 @@
+* {
+    color: purple;
+    font-family: Arial;
+    font-size: 25px;
+}
+
+#home h1{
+    background-color: gray;
+    font-weight: bold;
+    text-align: center;
+    font-size: 80px;
+    color: black;
+}
+
+#affiliations img{
+    height: 300px;
+    width: auto;
+}
+
+// # if ID, . if class
