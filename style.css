@@ -4,12 +4,68 @@
     font-size: 25px;
 }
 
-#home h1{
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
     background-color: gray;
+    padding: 15px;
+
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: gray;
+}
+
+nav a {
+    text-decoration: none;
+    color: purple;
     font-weight: bold;
+    background-color: gray;
+}
+
+nav a:hover {
+    color: purple;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+#home h1{
+    margin: 250px;
     text-align: center;
+}
+
+#typing {
+    font-weight: bold;
     font-size: 80px;
     color: black;
+    font-family: "Times New Roman";
+}
+
+.cursor {
+    display: inline-block;
+    width: 8px;
+    height: 2.5em;
+    background: black;
+    margin-left: 3px;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
 }
 
 #affiliations img{
