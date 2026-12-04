@@ -1,0 +1,85 @@
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 48px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.achievement-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 14px;
+}
+
+.achievement-theme {
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.achievement-result { font-size: 15px; margin-top: 8px; }
+.achievement-meta   { font-size: 13px; }
+
+/* Achievement photo flip container */
+.photo-stack {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 280px;
+    padding: 0;
+    border: none;
+    border-radius: 18px !important;
+    background: transparent;
+    cursor: pointer;
+    perspective: 1000px;
+}
+
+/* 3D flip element */
+.photo-flipper {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+
+/* Flip interaction */
+.photo-stack.flipped .photo-flipper {
+    transform: rotateY(180deg);
+}
+
+/* Both front and back images */
+.photo-flipper img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    border-radius: 18px !important;
+    clip-path: inset(0 round 18px);
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+/* Back image */
+.photo-flipper img:last-child {
+    transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-stack img { transition: none; }
+}

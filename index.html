@@ -2,14 +2,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    
+    <title>Jermaine Beatriz Confesor | Portfolio</title>
+
+     <!-- base -->
+    <link rel="stylesheet" href="css/base/variables.css">
+    <link rel="stylesheet" href="css/base/reset.css">
+    <link rel="stylesheet" href="css/base/typography.css">
+    <link rel="stylesheet" href="css/base/layout.css">
+
+    <!-- components -->
+    <link rel="stylesheet" href="css/components/nav.css">
+    <link rel="stylesheet" href="css/components/pills.css">
+    <link rel="stylesheet" href="css/components/badges.css">
+    <link rel="stylesheet" href="css/components/carousel.css">
+    <link rel="stylesheet" href="css/components/buttons.css">
+
+    <!-- sections -->
+    <link rel="stylesheet" href="css/sections/about.css">
+    <link rel="stylesheet" href="css/sections/projects.css">
+    <link rel="stylesheet" href="css/sections/achievements.css">
+    <link rel="stylesheet" href="css/sections/affiliations.css">
+    <link rel="stylesheet" href="css/sections/contact.css">
+    
 </head>
 <body>
 
     <nav>
+        <a href="#about" id="nav-name">Jermaine Beatriz</a>
         <ul>
-            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#achievements">Achievements</a></li>
             <li><a href="#affiliations">Affiliations</a></li>
@@ -18,97 +43,212 @@
     </nav>
 
 
-    <section id="home">
-        <div class="home_leftSide">
-            <h1> 
-                <span id="typing"></span> <span class="cursor"></span>
-            </h1>
+    <section id="about">
+        <div class="about-leftSide">
+            <p id="about-tagline"> Driven by curiosity. Built to create. </p>
 
-            <h3> Hi! I am Jermaine Beatriz C. Nalla, a 2nd-year BS Computer Science student in Mapua Malayan Colleges Mindanao.</h3>
-            <p> An adaptable learner with experience in HTML, CSS, C++, Java, and JavaScript.</p>
-            <p> Stay tuned for exciting projects and collaborations! </p>
+            <p class="about-description">Hello there! I am</p>
+            <h1 id="about-name"> Jermaine Beatriz Confesor </h1>
+            <p class="about-description"> A 2nd-year BS Computer Science student at Mapua Malayan Colleges Mindanao. I build practical 
+                software solutions, with a growing focus on database engineering and AWS cloud technology.
+            </p>
+
+        <ul id="tech-stack">
+            <li class="skill">SQL</li>
+            <li class="skill">AWS</li>
+            <li class="skill">Python</li>
+            <li class="skill">Java</li>
+        </ul>
 
         </div>
 
-        <div id="myImage">
-            <img src="images/Portfolio_Pic.png" alt="Jermaine Beatriz C. Nalla">
+        <div id="about-myImage">
+            <img src="images/Portfolio_Pic.png" alt="Jermaine Beatriz Confesor">
         </div>
     </section>
 
 
     <section id="projects">
-        <h3> DoughFlow - A Bakery Management System </h3>
-        <p> A collaboration with Arem and Eli. Uses Java GUI and flatfile database </p>
+        <h2 class="section-title">Project Showcase</h2>
 
-        <br>
+        <article class="project-feature">
+            <div class="project-feature-img">
+                <img src="images/projects/lookapt/lookapt.png"
+                    alt="LookApt landing page showing a map of Davao City with nearby rentals">
+            </div>
 
-        <h3> Homey - An Apartment Hunter App </h3>
-        <p> Coming Soon! </p>
+            <div class="project-feature-info">
+                <div class="project-feature-title">
+                    <h3>Look<span>Apt</span></h3>
+                    <span class="badge badge-deployed">Deployed</span>
+                </div>
 
-        <br>
+                <p class="project-quote">
+                    It all started with a question: <em><strong>"What if renting was easier?"</strong></em>
+                    And so, I built this app.
+                </p>
 
+                <p class="project-desc">
+                    LookApt is an all-in-one platform for renters to browse and apply for
+                    their desired place, and for landlords to post listings and manage their
+                    tenants. It accompanies users throughout the whole rental process, with
+                    tools like calendar and monthly due tracker to make the journey
+                    hassle-free.
+                </p>
+
+                <a class="btn-primary" href="https://lookapt.onrender.com" target="_blank" rel="noopener">
+                    Try it here
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                </a>
+            </div>
+        </article>
     </section>
 
     <section id="achievements">
-        <div class="achievement-boxes">
-            <div id="pcsc">
-                <h3> Philippine Computing Science Congress (PCSC) All Women's Programming Competition </h3>
-                <p> 3rd Place - Individual and Team Categories </p>
-                <p> April 23, 2026 - University of the Immaculate Conception </p>
-            </div>
+        <h2 class="section-title">Achievements</h2>
 
-            <div class="achievement-pics">
-                <button class="prev"> < </button>
+        <div class="achievement-grid">
 
-                <div class="viewer">
-                    <div class="image-strip">
-                        <img class="slide" src="images/PCSC All.PNG" alt="PCSC All Women's Programming Competition">
-                        <img class="slide" src="images/PCSC Solo.PNG" alt="PCSC All Women's Programming Competition">
-                        <img class="slide" src="images/PCSC Team.jpeg" alt="PCSC All Women's Programming Competition">
-                        <img class="slide" src="images/PCSC CL.jpeg" alt="PCSC All Women's Programming Competition">
-                        <img class="slide" src="images/PCSC Certificate.png" alt="PCSC Certificate">
-                    </div>
-                </div>
+            <!-- PCSC -->
+            <article class="achievement-card">
 
-                <button class="next"> > </button>
+                <button class="photo-stack" type="button" aria-label="Flip PCSC photos">
+                    <span class="photo-flipper">
+                        <img src="images/pcsc/group.png" alt="PCSC Team MCM">
+                        <img src="images/pcsc/certificate.png" alt="PCSC Certificate">
+                    </span>
+                </button>
 
-            </div>
+                <h3>Philippine Computing Science Congress (PCSC) All Women's Programming Competition</h3>
+                <p class="achievement-result">3rd Place - Individual and Team Categories</p>
+                <p class="achievement-meta">April 23, 2026 - University of the Immaculate Conception</p>
+
+            </article>
+
+            <!-- DevCon -->
+            <article class="achievement-card">
+
+                <button class="photo-stack" type="button" aria-label="DevCon Hackathon photo">
+                    <span class="photo-flipper">
+                        <img src="images/devcon/hiraiya.jpeg" alt="DevCon Hackathon Team HirAlya">
+                        <img src="images/devcon/hiraiya2.jpg" alt="DevCon Hackathon Team HirAlya">
+                    </span>
+                </button>
+
+                <h3>DevCon Hackathon</h3>
+                <p class="achievement-theme">SUBAY: Navigating the Technical &amp; Ethical Path in Artificial Intelligence</p>
+                <p class="achievement-result">3rd Place - Team HirAlya</p>
+                <p class="achievement-meta">October 14, 2026 - University of Mindanao</p>
+
+            </article>
+
+            <!-- QCSP -->
+            <article class="achievement-card">
+
+                <button class="photo-stack" type="button" aria-label="Flip QCSP photos">
+                    <span class="photo-flipper">
+                        <img src="images/qcsp/javabakes.jpeg" alt="QCSP Capture-the-Flag Hackathon">
+                        <img src="images/qcsp/certificate.jpg" alt="QCSP Capture-the-Flag Hackathon Certificate">
+                    </span>
+                </button>
+
+                <h3>Quantum Computing Science Congress (QCSP) Capture-the-Flag Hackathon</h3>
+                <p class="achievement-result">Participant</p>
+                <p class="achievement-meta">June 27, 2026 - Ateneo de Davao University</p>
+
+            </article>
+
         </div>
-
-        <div class="achievement-boxes">
-            <div id="qcsp">
-                <h3> Quantum Computing Society of the Philippines (QCSP) Capture the Flag Hackathon Participant </h3>
-                <p> June 27, 2026 at Ateneo de Davao University </p>
-            </div>
-
-            <div class="achievement-pics">
-
-            </div>
-        </div>
-        
     </section>
+
+
 
     <section id="affiliations">
-        <h3> Coding Organization for Digital Excellence (CODE) - Community Engagement Head </h3>
-        <p> SY 2025-2026 </p>
-        <img src="images/CODE.png" alt="CODE Officers SY 2025-2026">
-        <br>
+        <h2 class="section-title">Affiliations</h2>
 
-        <h3> Computing Students Society (CSS) - Secretary </h3>
-        <p> April 2026 - Present </p>
-        <br>
+        <div class="affiliation-timeline">
 
-        <h3> Mapua MCM AWS Learners' Club - Member </h3>
-        <p> June 2026 - Present </p>
-        <br>
+            <!-- CSS - Internal Vice President -->
+            <article class="affiliation-item">
+                <div class="affiliation-date">
+                    Aug 2026 - Present
+                </div>
+
+                <div class="affiliation-marker">
+                    <span></span>
+                </div>
+
+                <div class="affiliation-details">
+                    <h3>Computing Students Society (CSS)</h3>
+                    <p class="affiliation-position">Internal Vice President</p>
+                    <p class="affiliation-location">
+                        Mapua Malayan Colleges Mindanao
+                        <span>Davao City</span>
+                    </p>
+                </div>
+            </article>
+
+            <!-- CSS - Secretary -->
+            <article class="affiliation-item">
+                <div class="affiliation-date">
+                    April 2026 - Aug 2026
+                </div>
+
+                <div class="affiliation-marker">
+                    <span></span>
+                </div>
+
+                <div class="affiliation-details">
+                    <h3>Computing Students Society (CSS)</h3>
+                    <p class="affiliation-position">Secretary</p>
+                    <p class="affiliation-location">
+                        Mapua Malayan Colleges Mindanao
+                        <span>Davao City</span>
+                    </p>
+                </div>
+            </article>
+
+            <!-- CODE - Community Engagement Head -->
+            <article class="affiliation-item">
+                <div class="affiliation-date">
+                    Oct 2025 - July 2026
+                </div>
+
+                <div class="affiliation-marker">
+                    <span></span>
+                </div>
+
+                <div class="affiliation-details">
+                    <h3>Coding Organization for Digital Excellence (CODE)</h3>
+                    <p class="affiliation-position">Community Engagement Head</p>
+                    <p class="affiliation-location">
+                        Mapua Malayan Colleges Mindanao
+                        <span>Davao City</span>
+                    </p>
+                </div>
+            </article>
+
+        </div>
     </section>
 
+
+
     <section id="contact">
-        <ul> FB: Jermaine Beatriz </ul>
-        <ul> GitHub: beabeybeii </ul>
+        <h3>Got some idea in mind? Let's bring it to life!</h3>
+        <a class="btn-primary" href="jbconfesor@gmail.com" target="_blank" rel="noopener">
+            jbconfesor@gmail.com
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+        </a>
     </section>
 
      <script src="script.js"></script>
+     <script src="js/achievements.js"></script>
 
 </body>
 </html>

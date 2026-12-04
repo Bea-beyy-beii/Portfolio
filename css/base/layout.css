@@ -1,0 +1,7 @@
+#projects, #achievements, #affiliations, #contact {
+  padding: 64px;
+}
+
+@media (max-width: 768px) {
+  #projects, #achievements, #affiliations, #contact { padding: 48px 24px; }
+}

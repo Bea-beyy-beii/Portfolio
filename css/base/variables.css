@@ -1,0 +1,18 @@
+:root {
+  /* colors */
+  --bg: #F5F9FC;
+  --card: #FFFFFF;
+  --text: #0B1F3A;
+  --muted: #3F4A5C;
+  --primary: #2563EB;
+  --sky: #BAE0FF;
+  --amber: #F6B042;
+  --pill: #E0F0FF;
+  --border: #D5E3F0;
+  --gradient: linear-gradient(90deg, #1D4ED8 0%, #8B5CF6 60%, #B04FD8 100%);
+  --pill-dark: #0B1F3A;
+
+  /* fonts */
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'Playfair Display', serif;
+}

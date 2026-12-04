@@ -1,0 +1,46 @@
+.achievement-pics {
+  position: relative;
+  flex: 1 1 480px;
+  max-width: 600px;
+}
+
+.viewer { width: 100%; overflow: hidden; border-radius: 12px; }
+
+.image-strip {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 380px;
+  object-fit: contain;
+  background: var(--pill);
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.prev:hover, .next:hover { background: var(--sky); }
+.prev { left: 10px; }
+.next { right: 10px; }
+
+@media (max-width: 768px) {
+  .achievement-pics { width: 100%; }
+  .slide { height: 260px; }
+}

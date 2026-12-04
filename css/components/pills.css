@@ -1,0 +1,18 @@
+#tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.skill {
+  background:
+    linear-gradient(var(--pill-dark), var(--pill-dark)) padding-box,
+    var(--gradient) border-box;
+  border: 2px solid transparent;
+  color: #FFFFFF;
+  padding: 5px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
